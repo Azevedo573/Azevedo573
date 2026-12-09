@@ -117,7 +117,13 @@ Algumas frentes de desenvolvimento e iniciativas nas quais venho trabalhando:
   <br />
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Azevedo573&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity" />
 </div>
-
+<div align="center">
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Azevedo573&bg_color=0d1117&color=8a2be2&line=8a2be2&point=ffffff&area_color=8a2be2&area=true&hide_border=true"
+    alt="GitHub Activity Graph"
+  />
+</div>
 ## 🤝 Let's connect
 
 Estou aberto a conexões profissionais, troca de conhecimento e colaboração em projetos de tecnologia, desenvolvimento de software, qualidade e automação.
