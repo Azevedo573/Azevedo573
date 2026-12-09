@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:7C3AED&height=230&section=header&text=Antonio%20Carlos%20Azevedo&fontSize=38&fontColor=FFFFFF&fontAlignY=36&desc=IT%20Supervisor%20%7C%20Full%20Stack%20Developer%20%7C%20QA%20%26%20Automation&descSize=16&descAlignY=56&animation=fadeIn" alt="Antonio Carlos Azevedo" />
-
-  <a href="https://github.com/Azevedo573">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+software.+Solving+problems.;Full+Stack+Development;Quality+Assurance+%26+Automation;Infrastructure+%26+Cloud;Always+learning.+Always+building." alt="Areas of expertise" />
-  </a>
-
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:7C3AED&height=230&section=header&text=Antonio%20Carlos%20Azevedo&fontSize=38&fontColor=FFFFFF&fontAlignY=36&desc=IT%20Supervisor%20%7C%20Full%20Stack%20Developer%20%7C%20QA%20Engineer&descSize=16&descAlignY=56&animation=fadeIn"
+    width="100%"
+    alt="Header"
+  />
+</div>
   <p>
     <a href="https://www.linkedin.com/in/antoniocarlosazevedo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:acarlos573@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
